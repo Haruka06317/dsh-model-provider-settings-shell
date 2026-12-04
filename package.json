@@ -13,11 +13,11 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Haruka0000000/dsh-model-provider-settings-shell.git"
+    "url": "git+https://github.com/Haruka06317/dsh-model-provider-settings-shell.git"
   },
-  "homepage": "https://github.com/Haruka0000000/dsh-model-provider-settings-shell#readme",
+  "homepage": "https://github.com/Haruka06317/dsh-model-provider-settings-shell#readme",
   "bugs": {
-    "url": "https://github.com/Haruka0000000/dsh-model-provider-settings-shell/issues"
+    "url": "https://github.com/Haruka06317/dsh-model-provider-settings-shell/issues"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",
