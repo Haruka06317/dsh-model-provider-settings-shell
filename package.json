@@ -1,0 +1,73 @@
+{
+  "name": "dsh-model-provider-settings-shell",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "A non-persisting DSH model-provider settings page shell built on Radix Primitives, with synthetic demo data and no model backend.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "settings-page",
+    "radix-ui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Haruka0000000/dsh-model-provider-settings-shell.git"
+  },
+  "homepage": "https://github.com/Haruka0000000/dsh-model-provider-settings-shell#readme",
+  "bugs": {
+    "url": "https://github.com/Haruka0000000/dsh-model-provider-settings-shell/issues"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
+  "license": "MIT",
+  "main": "./lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "lib",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && node --check lib/host.js && node --check lib/client.js",
+    "sync:locale": "node scripts/sync-locale.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-switch": "^1.4.1",
+    "@radix-ui/react-tabs": "^1.2.1",
+    "@radix-ui/react-toast": "^1.3.1",
+    "@radix-ui/react-tooltip": "^1.4.1"
+  },
+  "devDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.1-rc.1 <0.3.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

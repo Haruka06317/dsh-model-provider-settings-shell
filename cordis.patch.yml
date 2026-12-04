@@ -1,0 +1,4 @@
+- insert:
+    - id: model-provider-settings-shell
+      name: dsh-model-provider-settings-shell
+      config: {}
